@@ -1,0 +1,677 @@
+body {
+  margin: 0;
+  font-family: 'Inter', sans-serif;
+}
+
+/* ===== HERO ===== */
+
+.hero {
+  background: #f1efec;
+  width: 100%;
+}
+
+
+.top-bar {
+  background: #351b64;
+  color: white;
+
+  padding: 35px 70px;
+
+  font-weight: 700;
+  letter-spacing: 10px;
+  font-size: 26px;
+
+  box-shadow:
+    0 0 10px #6c2bd9,
+    0 0 20px #6c2bd9,
+    0 0 40px #6c2bd9;
+}
+
+
+.hero-contenedor {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+
+  padding: 70px 8% 60px 8%;
+
+  gap: 60px;
+}
+/* TEXTO */
+
+.hero-texto {
+  width: 50%;
+  text-align: left;
+}
+
+.sub {
+  font-size: 18px;
+  margin-bottom: 10px;
+}
+
+.hero-texto h1 {
+  font-family: 'Space Grotesk', sans-serif;
+  font-size: 72px;
+  line-height: 1.05;
+  margin-bottom: 20px;
+}
+
+.desc {
+  font-size: 18px;
+  max-width: 520px;
+  margin-top: 20px;
+}
+
+/* ===== BOTONES ===== */
+
+.btn {
+  display: inline-block;
+  margin-top: 25px;
+  padding: 14px 32px;
+
+  color: white;
+  text-decoration: none;
+  font-family: 'Inter', sans-serif;
+  font-weight: 500;
+
+  background: #222;
+  border-radius: 40px;
+
+  border: 1px solid rgba(255,255,255,0.2);
+
+  transition: all 0.3s ease;
+
+  box-shadow: none;
+}
+
+.btn:hover {
+  background: #2a1a4d;
+
+  box-shadow:
+    0 0 20px #c084fc,
+    0 0 40px #c084fc,
+    0 0 80px #a855f7,
+    0 0 120px #a855f7,
+    0 0 160px #a855f7;
+
+  transform: scale(1.07);
+}
+
+
+/* IMAGEN */
+.hero-img {
+  width: 50%;
+  display: flex;
+  justify-content: flex-end;
+}
+
+.hero-img img {
+  width: 100%;
+  max-width: 700px;
+}
+
+/* ===== BARRA EN MOVIMIENTO ===== */
+
+.barra-movimiento {
+  width: 100%;
+  overflow: hidden;
+  background: #e9e6e3;
+  border-top: 4px solid #5a3d8a;
+  border-bottom: 4px solid #5a3d8a;
+}
+
+.texto-movimiento {
+  white-space: nowrap;
+  font-family: 'Inter', sans-serif;
+  font-size: 28px;
+  padding: 15px 0;
+  animation: moverTexto 10s linear infinite;
+}
+
+/* ANIMACION */
+
+@keyframes moverTexto {
+  from {
+    transform: translateX(100%);
+  }
+  to {
+    transform: translateX(-100%);
+  }
+}
+
+@keyframes neonPulse {
+  from {
+    box-shadow:
+      0 0 5px #8b5cf6,
+      0 0 10px #8b5cf6,
+      0 0 20px #a855f7,
+      0 0 40px #a855f7;
+  }
+
+  to {
+    box-shadow:
+      0 0 10px #c084fc,
+      0 0 20px #c084fc,
+      0 0 40px #c084fc,
+      0 0 80px #c084fc;
+  }
+}
+
+.contenedor-servicios {
+  position: relative;
+  width: 100%;
+  height: 100vh; /* Altura de toda la pantalla */
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  overflow: hidden;
+}
+
+/* Fondo */
+.imagen-fondo {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  z-index: 1;
+}
+
+.imagen-fondo img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover; /* Mantiene la proporción de tu collage */
+}
+
+/* Tarjeta Flotante */
+.tarjeta-blanca {
+  position: relative;
+  z-index: 2;
+  background: white;
+  width: 90%;
+  max-width: 850px;
+  padding: 60px 40px;
+  border-radius: 80px; /* Bordes redondeados idénticos a la foto */
+  text-align: center;
+  box-shadow: 0 25px 50px rgba(0,0,0,0.3);
+}
+
+/* Tipografías */
+.servicios-tags {
+  display: flex;
+  justify-content: center;
+  gap: 40px;
+  margin-bottom: 15px;
+}
+
+.servicios-tags span {
+  font-family: 'Inter', sans-serif;
+  font-size: 13px;
+  font-weight: 500;
+  color: #777;
+  letter-spacing: 1.5px;
+}
+
+.tarjeta-blanca h1 {
+  font-family: 'Space Grotesk', sans-serif;
+  font-weight: 700;
+  font-size: clamp(40px, 8vw, 95px); /* Se ajusta al tamaño de pantalla */
+  line-height: 0.85;
+  color: #000;
+  margin: 10px 0;
+}
+
+.tarjeta-blanca p {
+  font-family: 'Inter', sans-serif;
+  font-size: 18px;
+  color: #333;
+  line-height: 1.5;
+  max-width: 600px;
+  margin: 25px auto;
+}
+
+/* Botón y Firma */
+@import url('https://fonts.googleapis.com/css2?family=Dancing+Script:wght@600&display=swap');
+/* Contenedor para ponerlos uno al lado del otro */
+.contenedor-boton-firma {
+    display: flex;
+    align-items: center; /* Alinea verticalmente */
+    justify-content: center; /* Centra el conjunto en la tarjeta */
+    gap: 12px; /* Espacio pequeño entre botón y firma */
+    margin-top: 25px;
+}
+
+.btn-negro {
+    background: #222;
+    color: white;
+    text-decoration: none;
+    font-family: 'Inter', sans-serif;
+    padding: 10px 24px;
+    border-radius: 50px;
+    font-size: 13px;
+    font-weight: 600;
+}
+
+.firma-manuscrita {
+    /* IMPORTANTE: El nombre exacto es 'Dancing Script' */
+    font-family: 'Dancing Script', cursive !important; 
+    font-size: 16px; /* Más chica como pediste */
+    color: #1a1a1a;
+    transform: rotate(-5deg); /* Inclinación de firma real */
+    display: inline-block;
+}
+
+/* Ajuste para móviles */
+@media (max-width: 600px) {
+  .tarjeta-blanca {
+    padding: 40px 20px;
+    border-radius: 40px;
+  }
+  .servicios-tags {
+    gap: 15px;
+  }
+}
+
+.about {
+  background: black;
+  color: white;
+  padding: 80px 10%;
+}
+
+.about-container {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.about-text {
+  width: 55%;
+}
+
+.about-text h2 {
+  font-size: 90px;
+  margin-bottom: 20px;
+}
+
+.about-text p {
+  font-size: 18px;
+  color: #ccc;
+  line-height: 1.4;
+  margin-bottom: 12px;
+}
+
+.about-text h2 {
+  font-size: 90px;
+  margin-bottom: 10px;
+}
+
+.about-bold {
+  margin-top: 20px;
+  font-weight: bold;
+  color: white;
+}
+
+.about-team {
+  width: 30%;
+  border-left: 1px solid #555;
+  padding-left: 30px;
+}
+
+.team-member {
+  display: flex;
+  align-items: center;
+  gap: 20px; /* 👈 mejor que margin */
+  margin-bottom: 25px;
+}
+.team-member img {
+  width: 80px;
+  height: 80px;
+  border-radius: 50%;
+  object-fit: cover;
+}
+
+.team-member h4 {
+  margin: 0;
+}
+
+.team-member span {
+  font-size: 12px;
+  color: #aaa;
+}
+
+.about-logos {
+  margin-top: 30px;
+  display: flex;
+  gap: 25px;
+}
+
+.about-logos img {
+  height: 35px;
+  opacity: 0.8;
+}
+
+.grow {
+  background: #351b64;
+  color: white;
+  padding: 80px 10%;
+}
+
+.grow-top {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+}
+
+.grow-text {
+  width: 40%;
+  font-size: 18px;
+  line-height: 1.6;
+}
+
+.grow-title h2 {
+  font-size: 90px;
+  margin: 0;
+}
+
+.grow-title span {
+  letter-spacing: 10px;
+  font-size: 24px;
+  font-weight: 600;
+}
+
+.grow-items {
+  margin-top: 60px;
+  display: flex;
+  gap: 20px;
+}
+
+.grow-item {
+  flex: 1;
+  padding: 25px;
+  border: 1px solid rgba(255,255,255,0.15);
+  border-radius: 12px;
+  transition: all 0.3s ease;
+  background: rgba(0,0,0,0.1);
+}
+.star {
+  font-size: 30px;
+  margin-bottom: 10px;
+}
+
+.grow-item h3 {
+  margin-bottom: 10px;
+}
+
+.grow-item p {
+  color: #ddd;
+  font-size: 14px;
+}
+
+.grow-item:hover {
+  background: rgba(255,255,255,0.05);
+  border: 1px solid #a855f7;
+  box-shadow: 0 0 15px #8b5cf6, 0 0 30px #8b5cf6;
+  transform: translateY(-6px);
+}
+
+.grow-item:hover h3 {
+  color: #c084fc;
+}
+
+.grow-item:hover .star {
+  color: #c084fc;
+}
+
+.btn-glow:hover {
+  background: #2a1a4d;
+  border: 1px solid #a855f7;
+  box-shadow: 
+    0 0 10px #8b5cf6,
+    0 0 20px #8b5cf6,
+    0 0 40px #8b5cf6;
+}
+
+/* ===== BOTONES CENTAURI ===== */
+
+button,
+.btn,
+a.btn,
+.btn-glow {
+  background: #222;
+  color: white;
+  padding: 12px 25px;
+  border-radius: 25px;
+  border: 1px solid rgba(255,255,255,0.2);
+  transition: all 0.3s ease;
+  cursor: pointer;
+  text-decoration: none;
+  display: inline-block;
+}
+
+
+/* HOVER EFECTO GLOW */
+
+button:hover,
+.btn:hover,
+a.btn:hover,
+.btn-glow:hover {
+  background: #2a1a4d;
+  border: 1px solid #a855f7;
+  box-shadow:
+    0 0 10px #8b5cf6,
+    0 0 20px #8b5cf6,
+    0 0 40px #8b5cf6;
+  transform: translateY(-2px);
+}
+
+.servicios-abajo {
+  margin-top: 50px;
+}
+
+.mi-footer {
+  /* Este es el color morado oscuro de tu captura */
+  background-color: #351b64; 
+  
+  /* Centrado total */
+  text-align: center;
+  padding: 50px 20px;
+  font-family: 'Inter', sans-serif;
+  
+  /* Asegura que no haya bordes blancos extraños */
+  width: 100%;
+}
+
+.links-legales {
+  margin-bottom: 15px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 10px;
+}
+
+.links-legales a {
+  color: rgba(255, 255, 255, 0.8); /* Blanco con transparencia para suavidad */
+  text-decoration: none;
+  font-size: 14px;
+  transition: color 0.3s ease;
+}
+
+.links-legales a:hover {
+  color: #ffffff; /* Blanco puro al pasar el mouse */
+}
+
+.separador {
+  color: rgba(255, 255, 255, 0.3);
+  font-size: 12px;
+}
+
+.copyright {
+  color: rgba(255, 255, 255, 0.5); /* Gris claro/transparente */
+  font-size: 13px;
+  margin: 0;
+  letter-spacing: 0.5px;
+}
+
+.contacto {
+  background: #111;
+  color: white;
+  padding: 80px 10%;
+  text-align: center;
+}
+
+.contacto h2 {
+  font-size: 50px;
+  margin-bottom: 40px;
+}
+
+.contacto form {
+  max-width: 500px;
+  margin: auto;
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+}
+
+.contacto input,
+.contacto textarea {
+  padding: 14px;
+  border-radius: 10px;
+  border: none;
+  outline: none;
+  font-family: 'Inter', sans-serif;
+}
+
+.contacto textarea {
+  min-height: 120px;
+  resize: none;
+}
+
+.grow-link {
+  text-decoration: none;
+  display: block;
+}
+
+.grow-link .grow-item {
+  cursor: pointer;
+}
+
+.grow-item {
+  text-decoration: none;
+  color: inherit;
+  display: block;
+}
+
+.contacto-form {
+  background: #f1efec;
+  padding: 80px 20px;
+  display: flex;
+  justify-content: center;
+}
+
+.contacto-form form {
+  width: 100%;
+  max-width: 500px;
+
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+}
+
+.contacto-form input,
+.contacto-form textarea {
+  padding: 14px;
+  border-radius: 10px;
+  border: 1px solid #ccc;
+  font-family: 'Inter', sans-serif;
+  font-size: 14px;
+}
+
+.contacto-form textarea {
+  min-height: 120px;
+  resize: none;
+}
+
+.contacto {
+  background: linear-gradient(135deg, #1a0f2e, #351b64);
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  padding: 80px 10%;
+}
+
+.contacto-container {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 60px;
+  width: 100%;
+}
+
+/* IZQUIERDA */
+
+.contacto-info {
+  width: 45%;
+  color: white;
+}
+
+.contacto-info h1 {
+  font-family: 'Space Grotesk', sans-serif;
+  font-size: 80px;
+  margin-bottom: 20px;
+}
+
+.contacto-info p {
+  font-size: 18px;
+  color: #ccc;
+  margin-bottom: 20px;
+}
+
+.contacto-detalles p {
+  font-size: 16px;
+  margin-bottom: 10px;
+}
+
+/* FORMULARIO */
+
+.contacto-formulario {
+  width: 45%;
+}
+
+.contacto-formulario form {
+  background: rgba(255,255,255,0.05);
+  backdrop-filter: blur(10px);
+  padding: 40px;
+  border-radius: 20px;
+
+  border: 1px solid rgba(255,255,255,0.1);
+
+  box-shadow:
+    0 0 20px rgba(168,85,247,0.3);
+}
+
+.contacto-formulario input,
+.contacto-formulario textarea {
+  width: 100%;
+  margin-bottom: 15px;
+  padding: 14px;
+
+  border-radius: 10px;
+  border: none;
+
+  background: rgba(255,255,255,0.1);
+  color: white;
+}
+
+.contacto-formulario input::placeholder,
+.contacto-formulario textarea::placeholder {
+  color: #ccc;
+}
+
+.contacto-formulario textarea {
+  min-height: 120px;
+}
+
+.insta-link {
+  color: white;
+  text-decoration: none;
+}
